@@ -5,9 +5,9 @@
 #
 
 # Inherit from the proprietary version
-include vendor/xiaomi/miuicamera-miatoll/common/BoardConfigVendor.mk
+include vendor/xiaomi/miuicamera-joyeuse/common/BoardConfigVendor.mk
 
-MIUICAMERA_PATH := vendor/xiaomi/miuicamera-miatoll
+MIUICAMERA_PATH := vendor/xiaomi/miuicamera-joyeuse
 
 # Build Hacks
 BUILD_BROKEN_DUP_SYSPROP := true
